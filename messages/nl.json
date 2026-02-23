@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Functies",
+    "about": "Over ons",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Spreek met de Wereld",
+    "subtitle": "Eén app, elke taal. Naadloze internationalisatie voor moderne webervaringen.",
+    "cta": "Aan de slag",
+    "learnMore": "Meer info"
+  },
+  "features": {
+    "title": "Waarom meertalig?",
+    "subtitle": "Bereik een wereldwijd publiek met minimale inspanning.",
+    "one": {
+      "title": "Makkelijk wisselen",
+      "desc": "Verander direct van taal. Geen herladen, vloeiende overgangen."
+    },
+    "two": {
+      "title": "RTL-ondersteuning",
+      "desc": "Volledige ondersteuning voor Arabisch en andere rechts-naar-links-talen."
+    },
+    "three": {
+      "title": "SEO-vriendelijk",
+      "desc": "Taalgebonden URL's en metatags voor betere vindbaarheid."
+    }
+  },
+  "about": {
+    "title": "Gemaakt voor iedereen",
+    "body": "Deze demo gebruikt Next.js en next-intl voor snelle, type-veilige vertalingen. Bootstrap houdt de interface responsief en toegankelijk."
+  },
+  "footer": {
+    "madeWith": "Gemaakt met",
+    "and": "en",
+    "languages": "Talen"
+  }
+}

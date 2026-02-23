@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "features": "Fonctionnalités",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Parlez au Monde",
+    "subtitle": "Une app, toutes les langues. Internationalisation fluide pour le web moderne.",
+    "cta": "Commencer",
+    "learnMore": "En savoir plus"
+  },
+  "features": {
+    "title": "Pourquoi multilingue ?",
+    "subtitle": "Touchez un public mondial avec un minimum d'effort.",
+    "one": {
+      "title": "Changement facile",
+      "desc": "Changez de langue instantanément. Pas de rechargement, transitions fluides."
+    },
+    "two": {
+      "title": "Prêt RTL",
+      "desc": "Support complet pour l'arabe et les langues de droite à gauche."
+    },
+    "three": {
+      "title": "SEO friendly",
+      "desc": "URLs et métadonnées par locale pour une meilleure découvrabilité."
+    }
+  },
+  "about": {
+    "title": "Conçu pour tous",
+    "body": "Cette démo utilise Next.js et next-intl pour des traductions rapides et typées. Bootstrap assure une interface responsive et accessible."
+  },
+  "footer": {
+    "madeWith": "Fait avec",
+    "and": "et",
+    "languages": "Langues"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Speak to the World",
+    "subtitle": "One app, every language. Seamless internationalization for modern web experiences.",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "title": "Why Go Multilingual?",
+    "subtitle": "Reach global audiences with minimal effort.",
+    "one": {
+      "title": "Easy Switching",
+      "desc": "Change language instantly. No page reload, smooth transitions."
+    },
+    "two": {
+      "title": "RTL Ready",
+      "desc": "Full support for Arabic and other right-to-left languages."
+    },
+    "three": {
+      "title": "SEO Friendly",
+      "desc": "Locale-aware URLs and meta tags for better discoverability."
+    }
+  },
+  "about": {
+    "title": "Built for Everyone",
+    "body": "This demo uses Next.js and next-intl for fast, type-safe translations. Bootstrap keeps the UI responsive and accessible."
+  },
+  "footer": {
+    "madeWith": "Made with",
+    "and": "and",
+    "languages": "Languages"
+  }
+}

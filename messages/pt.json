@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Início",
+    "features": "Recursos",
+    "about": "Sobre",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "Fale com o Mundo",
+    "subtitle": "Uma app, todos os idiomas. Internacionalização fluida para experiências web modernas.",
+    "cta": "Começar",
+    "learnMore": "Saiba mais"
+  },
+  "features": {
+    "title": "Por que multilíngue?",
+    "subtitle": "Alcance audiências globais com o mínimo esforço.",
+    "one": {
+      "title": "Mudança fácil",
+      "desc": "Mude de idioma instantaneamente. Sem recarregar, transições suaves."
+    },
+    "two": {
+      "title": "Pronto para RTL",
+      "desc": "Suporte completo para árabe e outras línguas da direita para a esquerda."
+    },
+    "three": {
+      "title": "Amigável para SEO",
+      "desc": "URLs e meta tags por idioma para melhor descoberta."
+    }
+  },
+  "about": {
+    "title": "Feito para todos",
+    "body": "Esta demo usa Next.js e next-intl para traduções rápidas e tipadas. O Bootstrap mantém a interface responsiva e acessível."
+  },
+  "footer": {
+    "madeWith": "Feito com",
+    "and": "e",
+    "languages": "Idiomas"
+  }
+}

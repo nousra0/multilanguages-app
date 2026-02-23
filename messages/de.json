@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Start",
+    "features": "Funktionen",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Sprich mit der Welt",
+    "subtitle": "Eine App, jede Sprache. Nahtlose Internationalisierung für moderne Web-Erlebnisse.",
+    "cta": "Loslegen",
+    "learnMore": "Mehr erfahren"
+  },
+  "features": {
+    "title": "Warum mehrsprachig?",
+    "subtitle": "Erreiche ein globales Publikum mit minimalem Aufwand.",
+    "one": {
+      "title": "Einfaches Wechseln",
+      "desc": "Sprache sofort wechseln. Kein Neuladen, flüssige Übergänge."
+    },
+    "two": {
+      "title": "RTL-Ready",
+      "desc": "Volle Unterstützung für Arabisch und andere rechts-nach-links-Sprachen."
+    },
+    "three": {
+      "title": "SEO-freundlich",
+      "desc": "Sprachabhängige URLs und Meta-Tags für bessere Auffindbarkeit."
+    }
+  },
+  "about": {
+    "title": "Für alle gemacht",
+    "body": "Diese Demo nutzt Next.js und next-intl für schnelle, typsichere Übersetzungen. Bootstrap hält die Oberfläche responsiv und zugänglich."
+  },
+  "footer": {
+    "madeWith": "Gemacht mit",
+    "and": "und",
+    "languages": "Sprachen"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "首页",
+    "features": "功能",
+    "about": "关于我们",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "与全世界交流",
+    "subtitle": "一个应用，多种语言。为现代 Web 体验提供无缝国际化。",
+    "cta": "开始使用",
+    "learnMore": "了解更多"
+  },
+  "features": {
+    "title": "为什么多语言？",
+    "subtitle": "以最小成本触达全球用户。",
+    "one": {
+      "title": "轻松切换",
+      "desc": "即时切换语言，无需刷新，过渡流畅。"
+    },
+    "two": {
+      "title": "支持 RTL",
+      "desc": "完整支持阿拉伯语等从右到左书写语言。"
+    },
+    "three": {
+      "title": "利于 SEO",
+      "desc": "按语言配置 URL 与元标签，提升可发现性。"
+    }
+  },
+  "about": {
+    "title": "为每个人而建",
+    "body": "本演示使用 Next.js 与 next-intl 实现快速、类型安全的翻译。Bootstrap 让界面响应式且易用。"
+  },
+  "footer": {
+    "madeWith": "使用",
+    "and": "与",
+    "languages": "语言"
+  }
+}
